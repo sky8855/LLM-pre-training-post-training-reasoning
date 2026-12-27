@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "step": 5000,
+  "tokens": 92160000,
+  "train_seconds": 1513.0779368909916,
+  "checkpoint_seconds": 31.441961348000405,
+  "wall_seconds": 1564.3150856449993,
+  "endpoint_scores": {
+    "loss": 4.079482823610306,
+    "perplexity": 59.11488911781646,
+    "bits_per_character": 5.885449639014294
+  },
+  "best_val_loss": 1.5445116013288498,
+  "tokens_per_second": 60908.95766371854,
+  "peak_memory_bytes": 20565732352,
+  "budget": "tokens",
+  "output": "/home/user2/work/project1/runs/muon-default"
+}

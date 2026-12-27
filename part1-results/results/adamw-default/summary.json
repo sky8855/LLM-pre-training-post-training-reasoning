@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "step": 5000,
+  "tokens": 92160000,
+  "train_seconds": 1269.7375707639953,
+  "checkpoint_seconds": 47.22512336899922,
+  "wall_seconds": 1343.2152928770001,
+  "endpoint_scores": {
+    "loss": 4.006424456834793,
+    "perplexity": 54.950042640401236,
+    "bits_per_character": 5.780048695571815
+  },
+  "best_val_loss": 1.5545745640993118,
+  "tokens_per_second": 72581.92725962086,
+  "peak_memory_bytes": 21771217920,
+  "budget": "tokens",
+  "output": "/home/user2/work/project1/runs/adamw-default"
+}

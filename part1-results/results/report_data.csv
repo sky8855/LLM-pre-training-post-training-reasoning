@@ -1,0 +1,7 @@
+run,optimizer,learning_rate,final_step,tokens,final_train_loss,final_val_loss,endpoint_val_loss,best_val_loss,train_seconds,wall_seconds,tokens_per_second,peak_memory_GiB,source
+adamw-default,adamw,0.0003,5000,92160000,0.0700,4.0064,4.0064,1.5546,1269.7,1343.2,72582,20.28,adamw-default/summary.json + metrics.csv (last row)
+adamw-other,adamw,0.00015,5000,92160000,0.0776,3.8114,3.8114,1.5472,1245.8,1314.8,73976,20.28,adamw-other/summary.json + metrics.csv (last row)
+muon-default,muon,0.01,5000,92160000,0.0623,4.0795,4.0795,1.5445,1513.1,1564.3,60909,19.15,muon-default/summary.json + metrics.csv (last row)
+muon-other,muon,0.005,5000,92160000,0.0620,4.1371,4.1371,1.5456,1536.3,1586.6,59987,19.15,muon-other/summary.json + metrics.csv (last row)
+sgdm-default,sgdm,0.1,5000,92160000,0.8115,1.6401,1.6401,1.5122,1263.9,1322.9,72915,19.15,sgdm-default/summary.json + metrics.csv (last row)
+sgdm-other,sgdm,0.05,5000,92160000,1.0719,1.5410,1.5410,1.5335,1247.1,1313.9,73899,19.15,sgdm-other/summary.json + metrics.csv (last row)

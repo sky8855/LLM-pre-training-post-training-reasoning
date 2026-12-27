@@ -1,0 +1,17 @@
+DDA5001 Part I - endpoint numbers (copied from summary.json / metrics.csv)
+Use these EXACT numbers in the report; do not let an agent invent values.
+
+run                 optim   LR        val_loss   train_s    tokens/s  
+----------------------------------------------------------------------
+adamw-default       adamw   0.0003    4.0064     1269.7     72582     
+adamw-other         adamw   0.00015   3.8114     1245.8     73976     
+muon-default        muon    0.01      4.0795     1513.1     60909     
+muon-other          muon    0.005     4.1371     1536.3     59987     
+sgdm-default        sgdm    0.1       1.6401     1263.9     72915     
+sgdm-other          sgdm    0.05      1.5410     1247.1     73899     
+
+Also required in report:
+  - training + validation loss curves for all six settings (loss_vs_*.png)
+  - one short generated sample + its optimizer and LR (samples.txt)
+  - learning-rate effect and any visible crossover
+  - main difficulties, solutions, each member's contribution
